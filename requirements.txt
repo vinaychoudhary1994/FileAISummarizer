@@ -1,0 +1,2 @@
+# Google GenAI SDK (Official Gemini API SDK)
+google-genai>=0.1.0
