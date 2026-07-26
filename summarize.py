@@ -21,7 +21,7 @@ def summarize_file(file_path: str, model_name: str = "gemini-3.6-flash") -> str:
     Reads a text file and generates a detailed summary using the Gemini API.
 
     :param file_path: Path to the text document to summarize.
-    :param model_name: Gemini model to use (default: 'gemini-2.5-flash').
+    :param model_name: Gemini model to use (default: 'gemini-3.6-flash').
     :return: Generated summary text.
     """
     # 1. Validate API Key
